@@ -1,0 +1,33 @@
+name,value,visible_pixels,component_pixels,status,score,edge_density,contrast,boundary_contrast,signed_center_contrast,dino_similarity,reference_mae,reference_texture_ratio,notes
+Side cover 2,1,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Side cover-1,2,543870,543870,UNCERTAIN,0.6,0.0036,0.1899,7.571,,0.34109124541282654,,,Geometry and DINOv2 evidence disagree
+Large_washer-2,3,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Large_washer-3,4,40,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Large_washer-4,5,37,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Large_washer-5,6,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Large_washer-1,7,58,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Small_Washer_2,8,1513,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Small_Washer_1,9,1000,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M10_5,10,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M10_4,11,24,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M10_3,12,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M10_2,13,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M10_1,14,60,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Bolts_M10_5,15,4292,4079,UNCERTAIN,,,,,,,,,Outside calibrated plane; another view required
+Bolts_M10_4,16,1746,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Bolts_M10_3,17,787,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Bolts_M10_2,18,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Bolts_M10_1,19,4752,4715,UNCERTAIN,,,,,,,,,Outside calibrated plane; another view required
+Nuts_M8_6,20,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M8_5,21,66,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M8_4,22,122,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M8_3,23,129,40,UNCERTAIN,0.0,0.0,0.0,,,,,,Projected region too small or outside the photo
+Nuts_M8_2,24,2267,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Nuts_M8_1,25,30,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Bolts_M8_6,26,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Bolts_M8_5,27,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+Bolts_M8_4,28,11937,11900,UNCERTAIN,0.7985,0.0467,0.4694,21.627,-4.892,0.32359492778778076,,,Geometry and DINOv2 evidence disagree
+Bolts_M8_3,29,11617,11580,UNCERTAIN,0.8555,0.0628,0.4922,9.331,-9.168,0.3261783719062805,,,Geometry and DINOv2 evidence disagree
+Bolts_M8_2,30,12172,12172,ABSENT,0.0295,0.0157,0.1618,6.224,-5.865,0.25161826610565186,,,Low local evidence; requires human confirmation
+Bolts_M8_1,31,12333,12333,ABSENT,0.1437,0.028,0.2075,7.922,-5.296,0.13517719507217407,,,Low local evidence; requires human confirmation
+Box,32,1683406,1683406,UNCERTAIN,0.62,0.0036,0.3216,51.088,,0.26829928159713745,,,Geometry and DINOv2 evidence disagree

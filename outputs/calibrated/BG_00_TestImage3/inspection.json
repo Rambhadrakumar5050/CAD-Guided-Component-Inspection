@@ -1,0 +1,690 @@
+{
+  "parts": [
+    {
+      "name": "side_cover",
+      "value": 1,
+      "visible_pixels": 4333,
+      "testable": true,
+      "bbox": [
+        2060,
+        454,
+        1,
+        181
+      ],
+      "center": [
+        2060.0,
+        544.0
+      ],
+      "component_pixels": 181,
+      "status": "UNCERTAIN",
+      "score": null,
+      "notes": "Outside calibrated plane; another view required"
+    },
+    {
+      "name": "box",
+      "value": 2,
+      "visible_pixels": 2672169,
+      "testable": true,
+      "bbox": [
+        1254,
+        193,
+        1821,
+        1928
+      ],
+      "center": [
+        2131.058971569538,
+        1139.1782821370953
+      ],
+      "component_pixels": 2672169,
+      "status": "PRESENT",
+      "score": 0.62,
+      "notes": "Sufficient appearance evidence (heuristic)",
+      "edge_density": 0.0053,
+      "contrast": 0.3849,
+      "boundary_contrast": 54.112,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "dino_similarity": 0.7832998037338257,
+      "real_bbox": [
+        1262,
+        178,
+        1813,
+        1960
+      ]
+    },
+    {
+      "name": "slanted_plate",
+      "value": 3,
+      "visible_pixels": 358,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "small_washer_2",
+      "value": 4,
+      "visible_pixels": 700,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "small_washer_1",
+      "value": 5,
+      "visible_pixels": 531,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "large_washer_5",
+      "value": 6,
+      "visible_pixels": 14443,
+      "testable": true,
+      "bbox": [
+        1517,
+        1897,
+        234,
+        159
+      ],
+      "center": [
+        1634.058108594031,
+        1958.5516001438332
+      ],
+      "component_pixels": 13905,
+      "status": "UNCERTAIN",
+      "score": 0.85,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0153,
+      "contrast": 0.2764,
+      "boundary_contrast": 3.894,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.368350088596344,
+      "real_bbox": [
+        1493,
+        1912,
+        229,
+        168
+      ]
+    },
+    {
+      "name": "large_washer_4",
+      "value": 7,
+      "visible_pixels": 25535,
+      "testable": true,
+      "bbox": [
+        1405,
+        919,
+        284,
+        257
+      ],
+      "center": [
+        1549.9619202024596,
+        1019.489264106924
+      ],
+      "component_pixels": 25289,
+      "status": "UNCERTAIN",
+      "score": 0.35,
+      "notes": "Ambiguous evidence; manual verification recommended",
+      "edge_density": 0.0171,
+      "contrast": 0.3506,
+      "boundary_contrast": 18.493,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 4.4065,
+      "reference_texture_ratio": 0.9512,
+      "dino_similarity": 0.3756149411201477,
+      "real_bbox": [
+        1400,
+        918,
+        272,
+        257
+      ]
+    },
+    {
+      "name": "large_washer_3",
+      "value": 8,
+      "visible_pixels": 12775,
+      "testable": true,
+      "bbox": [
+        2553,
+        1851,
+        229,
+        174
+      ],
+      "center": [
+        2657.693228044987,
+        1909.2100183456967
+      ],
+      "component_pixels": 12537,
+      "status": "UNCERTAIN",
+      "score": 0.85,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0131,
+      "contrast": 0.6038,
+      "boundary_contrast": 10.303,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.4071308970451355,
+      "real_bbox": [
+        2537,
+        1900,
+        240,
+        185
+      ]
+    },
+    {
+      "name": "large_washer_2",
+      "value": 9,
+      "visible_pixels": 17200,
+      "testable": true,
+      "bbox": [
+        2040,
+        1433,
+        251,
+        209
+      ],
+      "center": [
+        2158.8919219729364,
+        1506.6047683205436
+      ],
+      "component_pixels": 17071,
+      "status": "UNCERTAIN",
+      "score": 0.85,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0088,
+      "contrast": 0.4362,
+      "boundary_contrast": 8.092,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.44694843888282776,
+      "real_bbox": [
+        2013,
+        1446,
+        253,
+        216
+      ]
+    },
+    {
+      "name": "large_washer_1",
+      "value": 10,
+      "visible_pixels": 23418,
+      "testable": true,
+      "bbox": [
+        2658,
+        879,
+        277,
+        255
+      ],
+      "center": [
+        2781.7252540780596,
+        978.7363566487318
+      ],
+      "component_pixels": 23418,
+      "status": "PRESENT",
+      "score": 0.85,
+      "notes": "Sufficient appearance evidence (heuristic)",
+      "edge_density": 0.0129,
+      "contrast": 0.5622,
+      "boundary_contrast": 8.656,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.6252119541168213,
+      "real_bbox": [
+        2641,
+        876,
+        289,
+        266
+      ]
+    },
+    {
+      "name": "M10_nuts_5",
+      "value": 11,
+      "visible_pixels": 291,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M10_nuts_4",
+      "value": 12,
+      "visible_pixels": 211,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M10_nuts_3",
+      "value": 13,
+      "visible_pixels": 199,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M10_nuts_2",
+      "value": 14,
+      "visible_pixels": 72,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M10_nuts_1",
+      "value": 15,
+      "visible_pixels": 105,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M8_nuts_3",
+      "value": 16,
+      "visible_pixels": 6916,
+      "testable": true,
+      "bbox": [
+        2576,
+        634,
+        72,
+        111
+      ],
+      "center": [
+        2614.7913580246914,
+        688.7086419753086
+      ],
+      "component_pixels": 6480,
+      "status": "UNCERTAIN",
+      "score": null,
+      "notes": "Outside calibrated plane; another view required"
+    },
+    {
+      "name": "M8_nuts_6",
+      "value": 17,
+      "visible_pixels": 267,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M8_nuts_5",
+      "value": 18,
+      "visible_pixels": 114,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M8_nuts_4",
+      "value": 19,
+      "visible_pixels": 84,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M8_nuts_1",
+      "value": 20,
+      "visible_pixels": 394,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "M8_nuts_2",
+      "value": 21,
+      "visible_pixels": 109,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "value": 22,
+      "visible_pixels": 20258,
+      "testable": true,
+      "bbox": [
+        2589,
+        1883,
+        173,
+        159
+      ],
+      "center": [
+        2674.6931582584657,
+        1963.2111264685557
+      ],
+      "component_pixels": 20258,
+      "status": "UNCERTAIN",
+      "score": 0.85,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0298,
+      "contrast": 0.559,
+      "boundary_contrast": 14.863,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.3073039948940277,
+      "real_bbox": [
+        2574,
+        1935,
+        182,
+        170
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "value": 23,
+      "visible_pixels": 24811,
+      "testable": true,
+      "bbox": [
+        2080,
+        1471,
+        180,
+        182
+      ],
+      "center": [
+        2168.753375518923,
+        1562.6252468663092
+      ],
+      "component_pixels": 24811,
+      "status": "UNCERTAIN",
+      "score": 0.85,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0375,
+      "contrast": 0.5149,
+      "boundary_contrast": 16.282,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.2858772277832031,
+      "real_bbox": [
+        2053,
+        1485,
+        181,
+        189
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "value": 24,
+      "visible_pixels": 30763,
+      "testable": true,
+      "bbox": [
+        2698,
+        931,
+        218,
+        193
+      ],
+      "center": [
+        2807.0072678682004,
+        1027.2759834436006
+      ],
+      "component_pixels": 30683,
+      "status": "PRESENT",
+      "score": 0.85,
+      "notes": "Sufficient appearance evidence (heuristic)",
+      "edge_density": 0.0196,
+      "contrast": 0.5188,
+      "boundary_contrast": 9.646,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.48138731718063354,
+      "real_bbox": [
+        2682,
+        930,
+        228,
+        202
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "value": 25,
+      "visible_pixels": 31493,
+      "testable": true,
+      "bbox": [
+        1450,
+        962,
+        191,
+        213
+      ],
+      "center": [
+        1544.7533420125108,
+        1069.28136411266
+      ],
+      "component_pixels": 31493,
+      "status": "UNCERTAIN",
+      "score": 0.35,
+      "notes": "Ambiguous evidence; manual verification recommended",
+      "edge_density": 0.0,
+      "contrast": 0.2229,
+      "boundary_contrast": 13.998,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 26.1021,
+      "reference_texture_ratio": 0.5059,
+      "dino_similarity": 0.3535103499889374,
+      "real_bbox": [
+        1442,
+        961,
+        184,
+        213
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "value": 26,
+      "visible_pixels": 20102,
+      "testable": true,
+      "bbox": [
+        1555,
+        1931,
+        157,
+        160
+      ],
+      "center": [
+        1633.1832156004377,
+        2011.6139687593275
+      ],
+      "component_pixels": 20102,
+      "status": "UNCERTAIN",
+      "score": 0.85,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0266,
+      "contrast": 0.4002,
+      "boundary_contrast": 21.288,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "reference_mae": 0.0,
+      "reference_texture_ratio": 1.0,
+      "dino_similarity": 0.273061066865921,
+      "real_bbox": [
+        1529,
+        1948,
+        155,
+        166
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "value": 27,
+      "visible_pixels": 3107,
+      "testable": true,
+      "bbox": [
+        1244,
+        889,
+        36,
+        131
+      ],
+      "center": [
+        1258.6475700032186,
+        958.7885420019311
+      ],
+      "component_pixels": 3107,
+      "status": "UNCERTAIN",
+      "score": null,
+      "notes": "Outside calibrated plane; another view required"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "value": 28,
+      "visible_pixels": 18,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "value": 29,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "value": 30,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "value": 31,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "value": 32,
+      "visible_pixels": 5565,
+      "testable": true,
+      "bbox": [
+        2494,
+        660,
+        97,
+        64
+      ],
+      "center": [
+        2542.4251572327044,
+        691.1956873315364
+      ],
+      "component_pixels": 5565,
+      "status": "UNCERTAIN",
+      "score": null,
+      "notes": "Outside calibrated plane; another view required"
+    }
+  ],
+  "alignment": [
+    [
+      0.8449735639842283,
+      -0.038436758700986166,
+      166.48615145147517
+    ],
+    [
+      -0.02930496885214729,
+      0.9169072666126014,
+      61.27914631674633
+    ],
+    [
+      -3.178321929664432e-05,
+      -1.6583939786686077e-05,
+      1.0
+    ]
+  ],
+  "counts": {
+    "PRESENT": 3,
+    "ABSENT": 0,
+    "UNCERTAIN": 12,
+    "NOT_VISIBLE_IN_CAD": 17,
+    "NEEDS_ALIGNMENT": 0
+  },
+  "registration": {
+    "method": "four-point manual",
+    "valid": true,
+    "inliers": 4
+  },
+  "real_image": "C:\\Users\\Hp\\Downloads\\CAD_Problem1_Submission\\CAD_Final\\data\\case1\\BG_00_TestImage3.png"
+}

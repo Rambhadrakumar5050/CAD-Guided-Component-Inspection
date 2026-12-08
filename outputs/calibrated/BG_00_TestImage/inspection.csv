@@ -1,0 +1,33 @@
+name,value,visible_pixels,component_pixels,status,score,edge_density,contrast,boundary_contrast,signed_center_contrast,dino_similarity,reference_mae,reference_texture_ratio,notes
+side_cover,1,4333,181,UNCERTAIN,,,,,,,,,Outside calibrated plane; another view required
+box,2,2672169,2672169,PRESENT,0.62,0.0051,0.3814,52.838,,0.766301691532135,,,Sufficient appearance evidence (heuristic)
+slanted_plate,3,358,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+small_washer_2,4,700,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+small_washer_1,5,531,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+large_washer_5,6,14443,13905,UNCERTAIN,0.85,0.0153,0.2764,3.894,,0.368350088596344,0.0,1.0,Geometry and DINOv2 evidence disagree
+large_washer_4,7,25535,25289,UNCERTAIN,0.85,0.0168,0.3686,12.685,,0.42292866110801697,0.0,1.0,Geometry and DINOv2 evidence disagree
+large_washer_3,8,12775,12537,UNCERTAIN,0.85,0.0131,0.6038,10.303,,0.4071308970451355,0.0,1.0,Geometry and DINOv2 evidence disagree
+large_washer_2,9,17200,17071,UNCERTAIN,0.85,0.0088,0.4362,8.092,,0.44694843888282776,0.0,1.0,Geometry and DINOv2 evidence disagree
+large_washer_1,10,23418,23418,ABSENT,0.08,0.0,0.0072,0.1,,0.06163721904158592,27.5611,0.0128,Low local evidence; requires human confirmation
+M10_nuts_5,11,291,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M10_nuts_4,12,211,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M10_nuts_3,13,199,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M10_nuts_2,14,72,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M10_nuts_1,15,105,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M8_nuts_3,16,6916,6480,UNCERTAIN,,,,,,,,,Outside calibrated plane; another view required
+M8_nuts_6,17,267,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M8_nuts_5,18,114,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M8_nuts_4,19,84,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M8_nuts_1,20,394,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+M8_nuts_2,21,109,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+hex nut style 1 gradeab_iso-7_BRep_1.019,22,20258,20258,UNCERTAIN,0.85,0.0298,0.559,14.863,,0.3073039948940277,0.0,1.0,Geometry and DINOv2 evidence disagree
+hex nut style 1 gradeab_iso-7_BRep_1.020,23,24811,24811,UNCERTAIN,0.85,0.0375,0.5149,16.282,,0.2858772277832031,0.0,1.0,Geometry and DINOv2 evidence disagree
+hex nut style 1 gradeab_iso-7_BRep_1.021,24,30763,30683,ABSENT,0.08,0.0,0.0082,0.037,,0.14008721709251404,33.4448,0.0158,Low local evidence; requires human confirmation
+hex nut style 1 gradeab_iso-7_BRep_1.017,25,31493,31493,UNCERTAIN,0.85,0.025,0.4406,19.164,,0.3267800807952881,0.0,1.0,Geometry and DINOv2 evidence disagree
+hex nut style 1 gradeab_iso-7_BRep_1.018,26,20102,20102,UNCERTAIN,0.85,0.0266,0.4002,21.288,,0.273061066865921,0.0,1.0,Geometry and DINOv2 evidence disagree
+hex nut style 1 gradeab_iso-7_BRep_1.003,27,3107,3107,UNCERTAIN,,,,,,,,,Outside calibrated plane; another view required
+hex nut style 1 gradeab_iso-7_BRep_1.004,28,18,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+hex nut style 1 gradeab_iso-7_BRep_1.001,29,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+hex nut style 1 gradeab_iso-7_BRep_1.002,30,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+hex nut style 1 gradeab_iso-7_BRep_1.027,31,0,0,NOT_VISIBLE_IN_CAD,,,,,,,,,No sufficiently continuous pixels for this part in this CAD view
+hex nut style 1 gradeab_iso-7_BRep_1.028,32,5565,5565,UNCERTAIN,,,,,,,,,Outside calibrated plane; another view required

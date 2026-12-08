@@ -1,0 +1,572 @@
+{
+  "parts": [
+    {
+      "name": "Side cover 2",
+      "value": 1,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Side cover-1",
+      "value": 2,
+      "visible_pixels": 543870,
+      "testable": true,
+      "bbox": [
+        1038,
+        622,
+        877,
+        698
+      ],
+      "center": [
+        1470.61262617905,
+        968.4061283027194
+      ],
+      "component_pixels": 543870,
+      "status": "UNCERTAIN",
+      "score": 0.6,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0036,
+      "contrast": 0.1899,
+      "boundary_contrast": 7.571,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "dino_similarity": 0.34109124541282654,
+      "real_bbox": [
+        1033,
+        634,
+        881,
+        687
+      ]
+    },
+    {
+      "name": "Large_washer-2",
+      "value": 3,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Large_washer-3",
+      "value": 4,
+      "visible_pixels": 40,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Large_washer-4",
+      "value": 5,
+      "visible_pixels": 37,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Large_washer-5",
+      "value": 6,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Large_washer-1",
+      "value": 7,
+      "visible_pixels": 58,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Small_Washer_2",
+      "value": 8,
+      "visible_pixels": 1513,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Small_Washer_1",
+      "value": 9,
+      "visible_pixels": 1000,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M10_5",
+      "value": 10,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M10_4",
+      "value": 11,
+      "visible_pixels": 24,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M10_3",
+      "value": 12,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M10_2",
+      "value": 13,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M10_1",
+      "value": 14,
+      "visible_pixels": 60,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Bolts_M10_5",
+      "value": 15,
+      "visible_pixels": 4292,
+      "testable": true,
+      "bbox": [
+        548,
+        1332,
+        37,
+        136
+      ],
+      "center": [
+        566.6141211081148,
+        1403.2618288796273
+      ],
+      "component_pixels": 4079,
+      "status": "UNCERTAIN",
+      "score": null,
+      "notes": "Outside calibrated plane; another view required"
+    },
+    {
+      "name": "Bolts_M10_4",
+      "value": 16,
+      "visible_pixels": 1746,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Bolts_M10_3",
+      "value": 17,
+      "visible_pixels": 787,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Bolts_M10_2",
+      "value": 18,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Bolts_M10_1",
+      "value": 19,
+      "visible_pixels": 4752,
+      "testable": true,
+      "bbox": [
+        505,
+        413,
+        41,
+        147
+      ],
+      "center": [
+        525.2729586426299,
+        484.2059384941675
+      ],
+      "component_pixels": 4715,
+      "status": "UNCERTAIN",
+      "score": null,
+      "notes": "Outside calibrated plane; another view required"
+    },
+    {
+      "name": "Nuts_M8_6",
+      "value": 20,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M8_5",
+      "value": 21,
+      "visible_pixels": 66,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M8_4",
+      "value": 22,
+      "visible_pixels": 122,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M8_3",
+      "value": 23,
+      "visible_pixels": 129,
+      "testable": true,
+      "bbox": [
+        1192,
+        702,
+        1,
+        40
+      ],
+      "center": [
+        1192.0,
+        721.5
+      ],
+      "component_pixels": 40,
+      "status": "UNCERTAIN",
+      "score": 0.0,
+      "notes": "Projected region too small or outside the photo",
+      "edge_density": 0.0,
+      "contrast": 0.0,
+      "circle": 0.0,
+      "reliable": false,
+      "real_bbox": [
+        1189,
+        716,
+        2,
+        41
+      ]
+    },
+    {
+      "name": "Nuts_M8_2",
+      "value": 24,
+      "visible_pixels": 2267,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Nuts_M8_1",
+      "value": 25,
+      "visible_pixels": 30,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Bolts_M8_6",
+      "value": 26,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Bolts_M8_5",
+      "value": 27,
+      "visible_pixels": 0,
+      "testable": false,
+      "bbox": null,
+      "center": null,
+      "component_pixels": 0,
+      "status": "NOT_VISIBLE_IN_CAD",
+      "score": null,
+      "notes": "No sufficiently continuous pixels for this part in this CAD view"
+    },
+    {
+      "name": "Bolts_M8_4",
+      "value": 28,
+      "visible_pixels": 11937,
+      "testable": true,
+      "bbox": [
+        1080,
+        1167,
+        116,
+        135
+      ],
+      "center": [
+        1137.7389915966387,
+        1234.0665546218488
+      ],
+      "component_pixels": 11900,
+      "status": "UNCERTAIN",
+      "score": 0.7985,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0467,
+      "contrast": 0.4694,
+      "boundary_contrast": 21.627,
+      "signed_center_contrast": -4.892,
+      "reliable": true,
+      "dino_similarity": 0.32359492778778076,
+      "real_bbox": [
+        1083,
+        1174,
+        115,
+        130
+      ]
+    },
+    {
+      "name": "Bolts_M8_3",
+      "value": 29,
+      "visible_pixels": 11617,
+      "testable": true,
+      "bbox": [
+        1753,
+        1164,
+        119,
+        131
+      ],
+      "center": [
+        1811.8119170984455,
+        1229.1636442141623
+      ],
+      "component_pixels": 11580,
+      "status": "UNCERTAIN",
+      "score": 0.8555,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0628,
+      "contrast": 0.4922,
+      "boundary_contrast": 9.331,
+      "signed_center_contrast": -9.168,
+      "reliable": true,
+      "dino_similarity": 0.3261783719062805,
+      "real_bbox": [
+        1742,
+        1176,
+        117,
+        125
+      ]
+    },
+    {
+      "name": "Bolts_M8_2",
+      "value": 30,
+      "visible_pixels": 12172,
+      "testable": true,
+      "bbox": [
+        1073,
+        651,
+        120,
+        136
+      ],
+      "center": [
+        1132.1393361814,
+        718.2615839631942
+      ],
+      "component_pixels": 12172,
+      "status": "ABSENT",
+      "score": 0.0295,
+      "notes": "Low local evidence; requires human confirmation",
+      "edge_density": 0.0157,
+      "contrast": 0.1618,
+      "boundary_contrast": 6.224,
+      "signed_center_contrast": -5.865,
+      "reliable": true,
+      "dino_similarity": 0.25161826610565186,
+      "real_bbox": [
+        1069,
+        664,
+        122,
+        137
+      ]
+    },
+    {
+      "name": "Bolts_M8_1",
+      "value": 31,
+      "visible_pixels": 12333,
+      "testable": true,
+      "bbox": [
+        1766,
+        658,
+        123,
+        134
+      ],
+      "center": [
+        1827.5724479039975,
+        724.7663990918674
+      ],
+      "component_pixels": 12333,
+      "status": "ABSENT",
+      "score": 0.1437,
+      "notes": "Low local evidence; requires human confirmation",
+      "edge_density": 0.028,
+      "contrast": 0.2075,
+      "boundary_contrast": 7.922,
+      "signed_center_contrast": -5.296,
+      "reliable": true,
+      "dino_similarity": 0.13517719507217407,
+      "real_bbox": [
+        1764,
+        680,
+        123,
+        134
+      ]
+    },
+    {
+      "name": "Box",
+      "value": 32,
+      "visible_pixels": 1683406,
+      "testable": true,
+      "bbox": [
+        535,
+        288,
+        1837,
+        1324
+      ],
+      "center": [
+        1429.0178358637193,
+        934.5801185216163
+      ],
+      "component_pixels": 1683406,
+      "status": "UNCERTAIN",
+      "score": 0.62,
+      "notes": "Geometry and DINOv2 evidence disagree",
+      "edge_density": 0.0036,
+      "contrast": 0.3216,
+      "boundary_contrast": 51.088,
+      "signed_center_contrast": null,
+      "reliable": true,
+      "dino_similarity": 0.26829928159713745,
+      "real_bbox": [
+        505,
+        280,
+        1878,
+        1313
+      ]
+    }
+  ],
+  "alignment": [
+    [
+      1.0681577578773793,
+      0.07018365102571432,
+      -76.61880335048778
+    ],
+    [
+      0.02003461245558059,
+      1.0923499556479126,
+      -40.25343974433678
+    ],
+    [
+      1.006683795581254e-05,
+      5.088776620743999e-05,
+      1.0
+    ]
+  ],
+  "counts": {
+    "PRESENT": 0,
+    "ABSENT": 2,
+    "UNCERTAIN": 7,
+    "NOT_VISIBLE_IN_CAD": 23,
+    "NEEDS_ALIGNMENT": 0
+  },
+  "registration": {
+    "method": "four-point manual",
+    "valid": true,
+    "inliers": 4
+  },
+  "real_image": "data\\case2\\BG_00.png"
+}
